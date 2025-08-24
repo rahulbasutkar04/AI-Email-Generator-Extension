@@ -1,0 +1,55 @@
+/* AI Reply Button Styles */
+.ai-reply-button {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-width: 80px !important;
+    height: 32px !important;
+    padding: 0 12px !important;
+    margin-right: 8px !important;
+    background-color: #1a73e8 !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 4px !important;
+    font-family: 'Google Sans', Roboto, Arial, sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+    transition: background-color 0.2s ease !important;
+    text-decoration: none !important;
+    outline: none !important;
+    position: relative !important;
+    z-index: 1000 !important;
+}
+
+.ai-reply-button:hover {
+    background-color: #1557b0 !important;
+}
+
+.ai-reply-button:active {
+    background-color: #174ea6 !important;
+}
+
+.ai-reply-button:disabled {
+    background-color: #dadce0 !important;
+    color: #5f6368 !important;
+    cursor: not-allowed !important;
+}
+
+/* Prevent duplicate buttons */
+.ai-reply-button + .ai-reply-button {
+    display: none !important;
+}
+
+/* Ensure button is properly positioned in Gmail toolbar */
+.btC .ai-reply-button,
+.aDh .ai-reply-button,
+[role="toolbar"] .ai-reply-button {
+    order: -1 !important;
+    flex-shrink: 0 !important;
+}
+
+/* Hide any duplicate buttons that might slip through */
+.ai-reply-button[data-duplicate="true"] {
+    display: none !important;
+}
